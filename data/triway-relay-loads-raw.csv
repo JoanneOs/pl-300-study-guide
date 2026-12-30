@@ -1,0 +1,7 @@
+LoadID,TractorID,OriginFacility,DestFacility,LoadedMiles,DeadheadMiles,BasePay,FuelSurcharge,DetentionPay,Status
+VR-101,TR-01,SAT2,DFW6,265,15,620,95,0,Completed
+VR-102,TR-02,dfw6,IAH3,235,10,580,85,50,Completed
+VR-103,TR-01,SAT2,AUS1,78,12,260,40,0,Completed
+VR-102,TR-02,dfw6,IAH3,235,10,580,85,50,Completed
+VR-104,TR-02,IAH3,SAT2,190,15,PENDING,70,0,Completed
+VR-105,TR-01,SAT2,DFW6,0,20,150,0,0,TONU
