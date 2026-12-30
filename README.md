@@ -19,9 +19,9 @@ The PL-300 covers four core areas:
 | Prepare the data | 25–30% |
 | Model the data | 25–30% |
 | Visualize and analyze the data | 25–30% |
-| Deploy and maintain assets | 15–20% |
+| Manage and secure Power BI | 15–20% |
 
-*Always verify the current exam skills measured on Microsoft Learn before booking your test.*
+*Aligned to the [official PL-300 skills measured as of April 20, 2026](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300), checked December 30, 2026. Always confirm the current objectives before booking your exam.*
 
 ---
 
@@ -38,7 +38,7 @@ Basic familiarity with Excel tables and how databases store rows/columns helps, 
 ## How to Study With This Repo
 
 1. **Read the chapter** — Focus on *when* and *why* to use each feature.
-2. **Watch the exam traps** — Microsoft loves answers that are technically possible, but not the best practice.
+2. **Watch the exam traps** — Microsoft loves scenarios where several options may seem possible; choose the one that best meets the requirements.
 3. **Do the mini-labs and quiz** — Answer every question before expanding the answer key.
 4. **Use the cheat sheets** — Great for quick reviews the week before exam day.
 
@@ -46,29 +46,64 @@ Basic familiarity with Excel tables and how databases store rows/columns helps, 
 
 ## Chapters
 
-- [Chapter 1 — Power BI Fundamentals, Architecture, and Tenants](chapters/01-power-bi-fundamentals.md)
-- Chapter 2 — Connecting to Data Sources and Power Query *(coming next)*
-- Chapter 3 — Data Preparation and Transformations
-- Chapter 4 — Data Modeling and Star Schemas
-- Chapter 5 — DAX Fundamentals and Evaluation Context
-- Chapter 6 — Visualizations, Reports, and Interactivity
-- Chapter 7 — Analytics, Optimization, and Publishing
-- Chapter 8 — Power BI Service, Security, and Administration
-- Chapter 9 — Final Review and Scenario Practice
-- Appendix A — Quick Reference Tables
-- Appendix B — Exam Cheat Sheets
+| Chapter | Study status |
+| :--- | :--- |
+| [1 — Power BI Fundamentals, Architecture, and Tenants](chapters/01-power-bi-fundamentals.md) | Available |
+| [2 — Connecting to Data Sources and Power Query](chapters/02-data-sources-and-power-query.md) | Available |
+| [3 — Data Cleaning, Transformation, and Query Optimization](chapters/03-data-cleaning-and-transformation.md) | Available |
+| 4 — Data Modeling and Star Schemas | Planned |
+| 5 — DAX Fundamentals and Evaluation Context | Planned |
+| [6 — Visualizations, Reports, and Interactivity](chapters/06-visualizations-and-report-design.md) | Available: report authoring and design; advanced topics to follow |
+| 7 — Analytics, Optimization, and Publishing | Planned |
+| 8 — Power BI Service, Security, and Administration | Planned |
 
+### Practice & exam preparation
 
-- ## Practice & Exam Prep
-- [PL-300 Study Practice — 35 Scenario-Based Questions](./chapters/pl-300-practice-questions.md)  
-  *Triway Transportation training case study covering Prepare the Data, Model the Data, Visualize and Analyze the Data, and Manage and Secure Power BI, with a collapsible answer key and explanations.*
+- [35 scenario-based practice questions](chapters/pl-300-practice-questions.md) — TriWay Transportation training case study, with a collapsible answer key and explanations across all four domains.
+- Final review, additional scenario questions, and the technical vocabulary dictionary are planned.
 
+**Running project:** The first two chapters introduce Trailside Bikes. From Chapter 3 onward, use TriWay Transportation's fictional load records to practice cleaning, modeling, DAX, report design, and secure sharing. These training data and scenarios are invented and do not represent actual settlements or official Amazon Relay data.
+
+---
+
+## Certification coverage checklist
+
+Use this as a roadmap, not as a claim of exam readiness. **Covered** means the guide explains a topic and includes a relevant example or exercise; **Partial** means a brief explanation or question exists but needs a fuller lesson; **Gap** means write and practice the topic next. All four domains are high priority; Microsoft publishes domain weights, not question-level probabilities.
+
+| Domain and topic | Current coverage | Next action |
+| :--- | :--- | :--- |
+| Prepare: Sources, credentials, privacy, Import/DirectQuery/Direct Lake, parameters | Covered — Ch. 1–2 | Repeat connection and parameter practice |
+| Prepare: Profiling, nulls, errors, types, cleaning, custom columns | Covered — Ch. 2–3 | Complete the error-isolation lab |
+| Prepare: Grouping, reshaping, merge/append, references, load settings | Covered — Ch. 2–3 | Verify each transformation independently |
+| Prepare: Semi-structured sources, fact/dimension creation and keys | Partial — Ch. 1–3 | Add JSON expansion and key-validation labs |
+| Model: Properties, cardinality, direction, date table, role-playing dimensions | Partial — Ch. 1 and practice | Build Ch. 4 with a complete star schema |
+| Model: Aggregation, CALCULATE, context, statistical functions, time intelligence | Partial — Ch. 1 and practice | Build Ch. 5 with DAX exercises |
+| Model: Semi-additive measures, quick measures, calculated tables/columns, calculation groups | Partial — Ch. 1 and practice | Add worked examples and limitations |
+| Model: Reduce model size/grain; diagnose slow measures, visuals and relationships | Partial — Ch. 3 and practice | Add Performance Analyzer and DAX query lab |
+| Visualize: Visual choice, formatting, theme, data and conditional formatting, filters | Covered — Ch. 6 | Reproduce the report design lab |
+| Visualize: Bookmarks, tooltips, interactions, navigation, sorting, sync, layers and drillthrough | Covered/partial — Ch. 6 | Build dedicated navigation and interaction practice |
+| Visualize: Layout, accessibility, mobile, export, personalization, paginated reports | Partial — Ch. 6 | Add configuration walkthroughs |
+| Visualize: Visual calculations, Copilot authoring/narratives/model summaries, automatic page refresh | Gap | Add version-aware exercises and requirements |
+| Visualize: Analyze changes, AI visuals, bins, groups, clusters, reference lines, error bars, forecasting and anomalies | Partial — practice | Develop Ch. 7 analytics scenarios |
+| Manage: Workspaces, apps, publish/update, dashboards, distribution, endorsement, subscriptions/alerts | Partial — Ch. 1 and practice | Build Ch. 8 service walkthrough |
+| Manage: Gateway selection and scheduled model refresh | Partial — Ch. 1–3 | Add Service configuration exercise |
+| Manage: Roles, item access, model permissions, RLS roles/membership, sensitivity labels | Partial — Ch. 1 and practice | Develop publishing and security lab |
+
+### My readiness check
+
+- [ ] I have completed each domain's hands-on exercises.
+- [ ] I can explain storage choice, relationships, filter context, visualization design, and security without notes.
+- [ ] I have revisited every item marked Partial or Gap as the lessons are added.
+- [ ] I can explain why each incorrect practice answer is wrong.
+- [ ] I have attempted the latest official practice assessment and reviewed my weak areas.
+
+Microsoft provides an updated [official exam study guide and practice assessment links](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300). Use the current assessment experience; the questions here are original educational exercises, not leaked or actual exam questions.
 
 ---
 
 ## Quick Reminders Before You Start
 
-- **Clean data in Power Query**, not DAX.
-- **Import** stores data in Power BI (needs scheduled refresh); **DirectQuery** reads live from the source.
+- **Prepare and clean source data in Power Query**; use DAX for model calculations.
+- **Import** copies data into the model and needs refresh to reflect new source data; **DirectQuery** queries the underlying source when needed (not guaranteed real time).
 - **Workspaces** are for teams building content; **Apps** are for sharing finished reports with viewers.
 - **Hiding a page or visual is not security** — use **Row-Level Security (RLS)** instead.
