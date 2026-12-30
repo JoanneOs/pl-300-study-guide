@@ -51,11 +51,15 @@ Basic familiarity with Excel tables and how databases store rows/columns helps, 
 | [1 — Power BI Fundamentals, Architecture, and Tenants](chapters/01-power-bi-fundamentals.md) | Available |
 | [2 — Connecting to Data Sources and Power Query](chapters/02-data-sources-and-power-query.md) | Available |
 | [3 — Data Cleaning, Transformation, and Query Optimization](chapters/03-data-cleaning-and-transformation.md) | Available |
-| 4 — Data Modeling and Star Schemas | Planned |
+| [4 — Data Modeling, Relationships, and Star Schema](chapters/04-data-modeling-and-relationships.md) | Available |
 | 5 — DAX Fundamentals and Evaluation Context | Planned |
 | [6 — Visualizations, Reports, and Interactivity](chapters/06-visualizations-and-report-design.md) | Available: report authoring and design; advanced topics to follow |
 | 7 — Analytics, Optimization, and Publishing | Planned |
 | 8 — Power BI Service, Security, and Administration | Planned |
+
+### Practice datasets
+
+- [TriWay raw load CSV](data/triway-relay-loads-raw.csv) — six deliberately messy fictional records matching Chapter 3. Download the raw file, import it as Text/CSV, and name the query Loads_Raw. Keep BasePay as Text until you reach the error-handling step.
 
 ### Practice & exam preparation
 
@@ -75,10 +79,10 @@ Use this as a roadmap, not as a claim of exam readiness. **Covered** means the g
 | Prepare: Sources, credentials, privacy, Import/DirectQuery/Direct Lake, parameters | Covered — Ch. 1–2 | Repeat connection and parameter practice |
 | Prepare: Profiling, nulls, errors, types, cleaning, custom columns | Covered — Ch. 2–3 | Complete the error-isolation lab |
 | Prepare: Grouping, reshaping, merge/append, references, load settings | Covered — Ch. 2–3 | Verify each transformation independently |
-| Prepare: Semi-structured sources, fact/dimension creation and keys | Partial — Ch. 1–3 | Add JSON expansion and key-validation labs |
-| Model: Properties, cardinality, direction, date table, role-playing dimensions | Partial — Ch. 1 and practice | Build Ch. 4 with a complete star schema |
-| Model: Aggregation, CALCULATE, context, statistical functions, time intelligence | Partial — Ch. 1 and practice | Build Ch. 5 with DAX exercises |
-| Model: Semi-additive measures, quick measures, calculated tables/columns, calculation groups | Partial — Ch. 1 and practice | Add worked examples and limitations |
+| Prepare: Semi-structured sources, fact/dimension creation and keys | Partial — Ch. 1–4 | Practice key validation; add a JSON expansion lab |
+| Model: Properties, cardinality, direction, date table, role-playing dimensions | Covered — Ch. 4 | Reproduce the two-fact star schema and date-role lab |
+| Model: Aggregation, CALCULATE, context, statistical functions, time intelligence | Partial — Ch. 1, 4 and practice | Build Ch. 5 with DAX exercises |
+| Model: Semi-additive measures, quick measures, calculated tables/columns, calculation groups | Partial — Ch. 1, 4 and practice | Add worked examples and limitations |
 | Model: Reduce model size/grain; diagnose slow measures, visuals and relationships | Partial — Ch. 3 and practice | Add Performance Analyzer and DAX query lab |
 | Visualize: Visual choice, formatting, theme, data and conditional formatting, filters | Covered — Ch. 6 | Reproduce the report design lab |
 | Visualize: Bookmarks, tooltips, interactions, navigation, sorting, sync, layers and drillthrough | Covered/partial — Ch. 6 | Build dedicated navigation and interaction practice |
