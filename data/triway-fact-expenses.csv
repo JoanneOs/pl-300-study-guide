@@ -1,0 +1,4 @@
+ExpenseID,TractorID,ExpenseDate,ExpenseType,Amount
+EX-01,TR-01,2026-02-01,Fuel,180
+EX-02,TR-01,2026-02-03,Tolls,20
+EX-03,TR-02,2026-02-02,Fuel,160
