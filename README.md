@@ -62,6 +62,8 @@ Basic familiarity with Excel tables and how databases store rows/columns helps, 
 - ## Practice & Exam Prep
 - [PL-300 Study Practice — 35 Scenario-Based Questions](./chapters/pl-300-practice-questions.md)  
   *Triway Transportation training case study covering Prepare the Data, Model the Data, Visualize and Analyze the Data, and Manage and Secure Power BI, with a collapsible answer key and explanations.*
+- [PL-300 Question Bank — Set 2 (27 Additional Scenarios)](./chapters/pl-300-practice-questions-set-2.md)  
+  *Questions Q036–Q062 covering data preparation, modeling, visualization and analysis, with a hidden answer key, review tracker and Microsoft Learn references.*
 
 
 ---
